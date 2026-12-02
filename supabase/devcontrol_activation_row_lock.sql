@@ -1,0 +1,1 @@
+grant update(expires_at) on devcontrol.activation to service_role;
